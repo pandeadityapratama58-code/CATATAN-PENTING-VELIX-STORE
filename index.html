@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velix Store - Catatan Penting</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#ffffff;
+display:flex;
+justify-content:center;
+padding:25px;
+}
+
+.box{
+width:850px;
+max-width:100%;
+border:3px solid #000;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+h1,h2,h3{
+text-align:center;
+margin:0;
+}
+
+.line{
+border-top:2px solid black;
+margin:20px 0;
+}
+
+.btn{
+display:block;
+width:260px;
+margin:15px auto;
+padding:15px;
+background:black;
+color:white;
+text-decoration:none;
+text-align:center;
+border-radius:10px;
+font-size:18px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#444;
+}
+
+.page{
+display:none;
+}
+
+.active{
+display:block;
+}
+
+p{
+line-height:1.7;
+}
+
+.back{
+margin-top:30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<div id="home" class="page active">
+
+<h1>VELIX STORE</h1>
+
+<div class="line"></div>
+
+<h2>Catatan Penting</h2>
+
+<h3>Pilih Bahasa Kamu</h3>
+
+<a class="btn" href="#" onclick="showPage('indo')">🇮🇩 Indonesian</a>
+
+<a class="btn" href="#" onclick="showPage('english')">🇬🇧 English</a>
+
+</div>
+
+<div id="indo" class="page">
+
+<h2>⚠️ CATATAN PENTING WAJIB DIBACA</h2>
+
+<div class="line"></div>
+
+<h3>1. JIKA INGIN BERTANYA KEPADA ADMIN</h3>
+
+<p>
+Apabila Admin sedang offline, sibuk, atau belum membalas chat, mohon untuk tidak melakukan spam chat maupun spam telepon.
+<br><br>
+Apabila tetap melakukan spam secara berulang, Admin berhak memblokir nomor tersebut secara permanen.
+</p>
+
+<div class="line"></div>
+
+<h3>2. JIKA INGIN MELAKUKAN ORDER</h3>
+
+<p>
+Jika ingin melakukan order, jangan langsung menghubungi Admin karena tugas Admin bukan melayani pemesanan.
+<br><br>
+Silakan hubungi <b>Reseller 1</b>.
+<br><br>
+Apabila Reseller 1 belum membalas, kemungkinan sedang offline. Mohon bersabar dan jangan melakukan spam chat maupun spam telepon.
+<br><br>
+Reseller juga berhak memblokir nomor yang terbukti melakukan spam.
+<br><br>
+Jika Reseller 1 tidak memberikan balasan dalam waktu yang cukup lama, Anda dipersilakan menghubungi Admin untuk melakukan order.
+</p>
+
+<div class="line"></div>
+
+<h3>3. TUJUAN CATATAN INI</h3>
+
+<p>
+Peraturan ini dibuat agar proses pelayanan di Velix Store tetap tertib, nyaman, dan berjalan dengan lancar.
+<br><br>
+Spam chat maupun spam telepon dapat menyebabkan nomor WhatsApp Admin maupun Reseller terkena pembatasan sementara dari WhatsApp.
+<br><br>
+Oleh karena itu kami mohon kesabaran dan pengertian Anda.
+<br><br>
+Apabila Anda tidak ingin menunggu, Anda dipersilakan mencari toko lain.
+</p>
+
+<div class="line"></div>
+
+<p style="text-align:center;">
+📢 Jika ingin melakukan spam chat silakan melalui TikTok Official Velix Store, bukan melalui WhatsApp.
+<br><br>
+🙏 Terima kasih atas perhatian dan kerja sama Anda.
+</p>
+
+<a class="btn back" href="#" onclick="showPage('home')">⬅ Kembali</a>
+
+</div>
+
+<div id="english" class="page">
+
+<h2>⚠️ IMPORTANT NOTICE</h2>
+
+<div class="line"></div>
+
+<h3>1. CONTACTING THE ADMIN</h3>
+
+<p>
+If the Admin is offline, busy, or has not replied yet, please do not spam messages or phone calls.
+<br><br>
+Repeated spam may result in your number being permanently blocked.
+</p>
+
+<div class="line"></div>
+
+<h3>2. PLACING AN ORDER</h3>
+
+<p>
+Please do not contact the Admin directly for orders.
+<br><br>
+Kindly contact <b>Reseller 1</b>.
+<br><br>
+If Reseller 1 is offline, please wait patiently and avoid spamming messages or calls.
+<br><br>
+The Reseller also reserves the right to block numbers that repeatedly spam.
+<br><br>
+If Reseller 1 does not respond after a reasonable time, you may contact the Admin.
+</p>
+
+<div class="line"></div>
+
+<h3>3. PURPOSE OF THIS NOTICE</h3>
+
+<p>
+These rules are intended to keep Velix Store's services organized and efficient.
+<br><br>
+Spamming messages or calls may cause temporary WhatsApp restrictions for both the Admin and the Reseller.
+<br><br>
+We appreciate your patience and understanding.
+<br><br>
+If you prefer not to wait, you are welcome to shop elsewhere.
+</p>
+
+<div class="line"></div>
+
+<p style="text-align:center;">
+📢 If you wish to spam messages, please do so through Velix Store Official TikTok, not WhatsApp.
+<br><br>
+🙏 Thank you for your cooperation.
+</p>
+
+<a class="btn back" href="#" onclick="showPage('home')">⬅ Back</a>
+
+</div>
+
+</div>
+
+<script>
+
+function showPage(id){
+
+document.querySelectorAll('.page').forEach(function(page){
+page.classList.remove('active');
+});
+
+document.getElementById(id).classList.add('active');
+
+}
+
+</script>
+
+</body>
+</html>
